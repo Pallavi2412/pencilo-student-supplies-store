@@ -1,0 +1,1487 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pencilo - Student Supplies Store</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+
+<!-- =====================================================
+     HEADER
+===================================================== -->
+
+<header class="header">
+
+    <div class="logo">
+        <span>✏️</span>
+        Pencilo
+    </div>
+
+
+    <nav class="navbar">
+
+        <a href="#home">
+            Home
+        </a>
+
+        <a href="#categories">
+            Categories
+        </a>
+
+        <a href="#products">
+            Shop
+        </a>
+
+        <a href="#about">
+            About
+        </a>
+
+    </nav>
+
+
+    <div class="header-actions">
+
+        <!-- Search -->
+
+        <button
+            class="icon-btn"
+            onclick="openSearch()"
+            aria-label="Search">
+
+            🔍
+
+        </button>
+
+
+        <!-- Wishlist -->
+
+        <button
+            class="icon-btn wishlist-header-btn"
+            onclick="openWishlist()"
+            aria-label="Wishlist">
+
+            <span id="header-wishlist-icon">
+                ♡
+            </span>
+
+            <span
+                id="wishlist-count"
+                class="wishlist-count">
+
+                0
+
+            </span>
+
+        </button>
+
+
+        <!-- Cart -->
+
+        <button
+            class="cart-btn"
+            onclick="openCart()"
+            aria-label="Shopping Cart">
+
+            🛒
+
+            <span id="cart-count">
+                0
+            </span>
+
+        </button>
+
+
+        <!-- Account -->
+
+        <button
+            class="login-btn"
+            onclick="openLogin()"
+            id="account-btn">
+
+            Login
+
+        </button>
+
+    </div>
+
+</header>
+
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section
+    class="hero"
+    id="home">
+
+    <div class="hero-content">
+
+        <span class="hero-small">
+            🎒 Everything students need
+        </span>
+
+        <h1>
+
+            Study Better.
+
+            <br>
+
+            <span>
+                Create More.
+            </span>
+
+        </h1>
+
+        <p>
+
+            Discover colorful stationery, books and everyday
+            essentials for school and college.
+
+        </p>
+
+        <button
+            class="primary-btn"
+            onclick="scrollToProducts()">
+
+            Shop Now →
+
+        </button>
+
+    </div>
+
+
+    <div class="hero-image">
+
+        <div class="floating-item item-one">
+            📚
+        </div>
+
+        <div class="floating-item item-two">
+            ✏️
+        </div>
+
+        <div class="floating-item item-three">
+            🖍️
+        </div>
+
+        <div class="books">
+
+            <div>📕</div>
+            <div>📗</div>
+            <div>📘</div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     CATEGORIES
+===================================================== -->
+
+<section
+    class="section"
+    id="categories">
+
+    <div class="section-heading">
+
+        <div>
+
+            <span class="section-label">
+                EXPLORE
+            </span>
+
+            <h2>
+                Shop by Category
+            </h2>
+
+        </div>
+
+        <a href="#products">
+            View All →
+        </a>
+
+    </div>
+
+
+    <div class="categories">
+
+
+        <div
+            class="category-card purple"
+            onclick="filterProducts('Notebooks')">
+
+            <div class="category-icon">
+                📓
+            </div>
+
+            <h3>
+                Notebooks
+            </h3>
+
+            <p>
+                50+ items
+            </p>
+
+        </div>
+
+
+        <div
+            class="category-card yellow"
+            onclick="filterProducts('Textbooks')">
+
+            <div class="category-icon">
+                📚
+            </div>
+
+            <h3>
+                Textbooks
+            </h3>
+
+            <p>
+                80+ items
+            </p>
+
+        </div>
+
+
+        <div
+            class="category-card blue"
+            onclick="filterProducts('Pens')">
+
+            <div class="category-icon">
+                🖊️
+            </div>
+
+            <h3>
+                Pens
+            </h3>
+
+            <p>
+                40+ items
+            </p>
+
+        </div>
+
+
+        <div
+            class="category-card pink"
+            onclick="filterProducts('Pencils')">
+
+            <div class="category-icon">
+                ✏️
+            </div>
+
+            <h3>
+                Pencils
+            </h3>
+
+            <p>
+                30+ items
+            </p>
+
+        </div>
+
+
+        <div
+            class="category-card green"
+            onclick="filterProducts('Art Supplies')">
+
+            <div class="category-icon">
+                🎨
+            </div>
+
+            <h3>
+                Art Supplies
+            </h3>
+
+            <p>
+                60+ items
+            </p>
+
+        </div>
+
+
+        <div
+            class="category-card orange"
+            onclick="filterProducts('School Supplies')">
+
+            <div class="category-icon">
+                🎒
+            </div>
+
+            <h3>
+                School Supplies
+            </h3>
+
+            <p>
+                70+ items
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     PRODUCTS
+===================================================== -->
+
+<section
+    class="section products-section"
+    id="products">
+
+    <div class="section-heading">
+
+        <div>
+
+            <span class="section-label">
+                OUR COLLECTION
+            </span>
+
+            <h2>
+                Featured Products
+            </h2>
+
+        </div>
+
+        <a href="#products">
+            View All →
+        </a>
+
+    </div>
+
+
+    <div class="search-container">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="🔍 Search notebooks, pens, pencils..."
+            onkeyup="searchProducts()"
+            aria-label="Search products">
+
+
+        <select
+            id="sortProducts"
+            onchange="sortProducts()"
+            aria-label="Sort products">
+
+            <option value="default">
+                Sort By
+            </option>
+
+            <option value="low">
+                Price: Low to High
+            </option>
+
+            <option value="high">
+                Price: High to Low
+            </option>
+
+            <option value="rating">
+                Top Rated
+            </option>
+
+        </select>
+
+    </div>
+
+
+    <div
+        class="products-grid"
+        id="product-grid">
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     PRODUCT DETAILS
+===================================================== -->
+
+<section
+    class="product-details-section"
+    id="product-details">
+
+    <button
+        class="back-btn"
+        onclick="closeProductDetails()">
+
+        ← Back to Products
+
+    </button>
+
+
+    <div class="product-details-container">
+
+        <div
+            class="product-details-image"
+            id="details-image">
+
+            📓
+
+        </div>
+
+
+        <div class="product-details-info">
+
+            <span
+                class="details-category"
+                id="details-category">
+
+                Notebooks
+
+            </span>
+
+
+            <h1 id="details-name">
+                Spiral Notebook
+            </h1>
+
+
+            <div
+                class="details-rating"
+                id="details-rating">
+
+                ⭐ 4.8
+
+            </div>
+
+
+            <div class="details-price">
+
+                <span id="details-price">
+                    ₹120
+                </span>
+
+                <del id="details-old-price">
+                    ₹150
+                </del>
+
+            </div>
+
+
+            <p
+                class="details-description"
+                id="details-description">
+
+                A high-quality notebook perfect for school,
+                college and everyday note-taking.
+
+            </p>
+
+
+            <div class="quantity-section">
+
+                <span>
+                    Quantity
+                </span>
+
+                <div class="quantity-control">
+
+                    <button
+                        onclick="changeQuantity(-1)">
+
+                        −
+
+                    </button>
+
+                    <span id="product-quantity">
+                        1
+                    </span>
+
+                    <button
+                        onclick="changeQuantity(1)">
+
+                        +
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="details-actions">
+
+                <button
+                    class="primary-btn details-cart-btn"
+                    onclick="addDetailsToCart()">
+
+                    🛒 Add to Cart
+
+                </button>
+
+
+                <button
+                    class="wishlist-btn"
+                    id="details-wishlist-btn"
+                    onclick="toggleDetailsWishlist()">
+
+                    ♡
+
+                </button>
+
+            </div>
+
+
+            <div class="product-features">
+
+                <div>
+                    🚚
+                    <span>
+                        Fast Delivery
+                    </span>
+                </div>
+
+                <div>
+                    🔒
+                    <span>
+                        Secure Checkout
+                    </span>
+                </div>
+
+                <div>
+                    ↩️
+                    <span>
+                        Easy Returns
+                    </span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     STUDENT BANNER
+===================================================== -->
+
+<section class="student-banner">
+
+    <div class="student-content">
+
+        <span>
+            🌟 STUDENT ESSENTIALS
+        </span>
+
+        <h2>
+
+            Everything you need
+
+            <br>
+
+            for school & college.
+
+        </h2>
+
+        <p>
+            From your first notebook to your final project.
+        </p>
+
+        <button
+            class="primary-btn"
+            onclick="scrollToProducts()">
+
+            Start Shopping →
+
+        </button>
+
+    </div>
+
+
+    <div class="student-illustration">
+
+        🎓
+        📚
+        ✏️
+        🎨
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer id="about">
+
+    <div class="footer-content">
+
+
+        <div class="footer-brand">
+
+            <div class="logo">
+                ✏️ Pencilo
+            </div>
+
+            <p>
+
+                Making student life a little more colorful,
+                one product at a time.
+
+            </p>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>
+                Shop
+            </h3>
+
+            <a href="#products">
+                Notebooks
+            </a>
+
+            <a href="#products">
+                Pens
+            </a>
+
+            <a href="#products">
+                Pencils
+            </a>
+
+            <a href="#products">
+                Art Supplies
+            </a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>
+                Account
+            </h3>
+
+            <a
+                href="#"
+                onclick="openLogin(); return false;">
+
+                Login
+
+            </a>
+
+            <a
+                href="#"
+                onclick="openLogin(); return false;">
+
+                Register
+
+            </a>
+
+            <a
+                href="#"
+                onclick="openOrders(); return false;">
+
+                My Orders
+
+            </a>
+
+            <a
+                href="#"
+                onclick="openWishlist(); return false;">
+
+                Wishlist
+
+            </a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>
+                Help
+            </h3>
+
+            <a href="#">
+                Contact Us
+            </a>
+
+            <a href="#">
+                Shipping
+            </a>
+
+            <a href="#">
+                Returns
+            </a>
+
+            <a href="#">
+                Privacy
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 Pencilo. All rights reserved.
+        </p>
+
+        <p>
+            Made for students 💜
+        </p>
+
+    </div>
+
+</footer>
+
+
+
+<!-- =====================================================
+     CART MODAL
+===================================================== -->
+
+<div
+    class="cart-modal"
+    id="cartModal">
+
+    <div
+        class="cart-overlay"
+        onclick="closeCart()">
+    </div>
+
+
+    <div class="cart-container">
+
+        <div class="cart-header">
+
+            <div>
+
+                <h2>
+                    🛒 Your Cart
+                </h2>
+
+                <p>
+                    Review your selected items
+                </p>
+
+            </div>
+
+            <button
+                class="cart-close"
+                onclick="closeCart()">
+
+                ✕
+
+            </button>
+
+        </div>
+
+
+        <div class="cart-content">
+
+            <div
+                class="cart-items"
+                id="cart-items">
+
+            </div>
+
+
+            <div class="cart-summary">
+
+                <h3>
+                    Order Summary
+                </h3>
+
+
+                <div class="summary-row">
+
+                    <span>
+                        Subtotal
+                    </span>
+
+                    <span id="cart-subtotal">
+                        ₹0
+                    </span>
+
+                </div>
+
+
+                <div class="summary-row">
+
+                    <span>
+                        Delivery
+                    </span>
+
+                    <span id="cart-delivery">
+                        ₹0
+                    </span>
+
+                </div>
+
+
+                <div class="summary-divider">
+                </div>
+
+
+                <div class="summary-total">
+
+                    <span>
+                        Total
+                    </span>
+
+                    <strong id="cart-total">
+                        ₹0
+                    </strong>
+
+                </div>
+
+
+                <button
+                    class="checkout-btn"
+                    onclick="proceedToCheckout()">
+
+                    Proceed to Checkout →
+
+                </button>
+
+
+                <button
+                    class="continue-shopping"
+                    onclick="closeCart()">
+
+                    ← Continue Shopping
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     WISHLIST MODAL
+===================================================== -->
+
+<div
+    class="wishlist-modal"
+    id="wishlistModal">
+
+    <div
+        class="wishlist-overlay"
+        onclick="closeWishlist()">
+    </div>
+
+
+    <div class="wishlist-container">
+
+        <div class="wishlist-header">
+
+            <div>
+
+                <h2>
+                    ❤️ My Wishlist
+                </h2>
+
+                <p>
+                    Products you want to save
+                </p>
+
+            </div>
+
+
+            <button
+                class="wishlist-close"
+                onclick="closeWishlist()">
+
+                ✕
+
+            </button>
+
+        </div>
+
+
+        <div
+            class="wishlist-items"
+            id="wishlist-items">
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     LOGIN MODAL
+===================================================== -->
+
+<div
+    class="modal"
+    id="loginModal">
+
+    <div class="modal-content login-modal">
+
+        <button
+            class="close-btn"
+            onclick="closeLogin()">
+
+            ×
+
+        </button>
+
+
+        <div class="login-logo">
+            ✏️
+        </div>
+
+
+        <h2>
+            Welcome to Pencilo!
+        </h2>
+
+
+        <p>
+            Your one-stop store for school & college essentials.
+        </p>
+
+
+        <form onsubmit="login(event)">
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Email address"
+                required>
+
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Password"
+                required>
+
+
+            <button
+                type="submit"
+                class="primary-btn login-submit">
+
+                Login
+
+            </button>
+
+        </form>
+
+
+        <p class="register-text">
+
+            Don't have an account?
+
+            <a href="#">
+                Register
+            </a>
+
+        </p>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     CHECKOUT MODAL
+===================================================== -->
+
+<div
+    class="checkout-modal"
+    id="checkoutModal">
+
+    <div
+        class="checkout-overlay"
+        onclick="closeCheckout()">
+    </div>
+
+
+    <div class="checkout-container">
+
+
+        <!-- Checkout Header -->
+
+        <div class="checkout-header">
+
+            <div>
+
+                <h2>
+                    🛍️ Checkout
+                </h2>
+
+                <p>
+                    Complete your order
+                </p>
+
+            </div>
+
+
+            <button
+                class="checkout-close"
+                onclick="closeCheckout()">
+
+                ✕
+
+            </button>
+
+        </div>
+
+
+        <!-- Checkout Content -->
+
+        <div class="checkout-content">
+
+
+            <!-- LEFT SIDE -->
+
+            <div class="checkout-left">
+
+
+                <!-- DELIVERY DETAILS -->
+
+                <div class="checkout-card">
+
+                    <h3>
+                        📍 Delivery Address
+                    </h3>
+
+
+                    <div class="checkout-form-group">
+
+                        <label for="checkout-name">
+                            Full Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="checkout-name"
+                            placeholder="Enter your full name"
+                            required>
+
+                    </div>
+
+
+                    <div class="checkout-form-group">
+
+                        <label for="checkout-email">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="checkout-email"
+                            placeholder="Enter your email"
+                            required>
+
+                    </div>
+
+
+                    <div class="checkout-form-group">
+
+                        <label for="checkout-phone">
+                            Phone Number
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="checkout-phone"
+                            placeholder="Enter your phone number"
+                            required>
+
+                    </div>
+
+
+                    <div class="checkout-form-group">
+
+                        <label for="checkout-address">
+                            Address
+                        </label>
+
+                        <textarea
+                            id="checkout-address"
+                            rows="3"
+                            placeholder="House number, street, area"
+                            required></textarea>
+
+                    </div>
+
+
+                    <div class="checkout-form-row">
+
+                        <div class="checkout-form-group">
+
+                            <label for="checkout-city">
+                                City
+                            </label>
+
+                            <input
+                                type="text"
+                                id="checkout-city"
+                                placeholder="City"
+                                required>
+
+                        </div>
+
+
+                        <div class="checkout-form-group">
+
+                            <label for="checkout-pincode">
+                                PIN Code
+                            </label>
+
+                            <input
+                                type="text"
+                                id="checkout-pincode"
+                                placeholder="PIN Code"
+                                maxlength="6"
+                                required>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- PAYMENT -->
+
+                <div class="checkout-card">
+
+                    <h3>
+                        💳 Payment Method
+                    </h3>
+
+
+                    <label class="payment-option">
+
+                        <input
+                            type="radio"
+                            name="paymentMethod"
+                            value="cod"
+                            checked>
+
+                        <span>
+                            💵 Cash on Delivery
+                        </span>
+
+                    </label>
+
+
+                    <label class="payment-option">
+
+                        <input
+                            type="radio"
+                            name="paymentMethod"
+                            value="upi">
+
+                        <span>
+                            📱 UPI
+                        </span>
+
+                    </label>
+
+
+                    <label class="payment-option">
+
+                        <input
+                            type="radio"
+                            name="paymentMethod"
+                            value="card">
+
+                        <span>
+                            💳 Card
+                        </span>
+
+                    </label>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- RIGHT SIDE -->
+
+            <div class="checkout-right">
+
+
+                <div class="checkout-card">
+
+                    <h3>
+                        🧾 Your Order
+                    </h3>
+
+
+                    <div
+                        id="checkout-items"
+                        class="checkout-items">
+
+                    </div>
+
+
+                    <div class="checkout-summary">
+
+
+                        <div class="summary-row">
+
+                            <span>
+                                Subtotal
+                            </span>
+
+                            <span id="checkout-subtotal">
+                                ₹0
+                            </span>
+
+                        </div>
+
+
+                        <div class="summary-row">
+
+                            <span>
+                                Delivery
+                            </span>
+
+                            <span id="checkout-delivery">
+                                ₹0
+                            </span>
+
+                        </div>
+
+
+                        <div class="summary-divider">
+                        </div>
+
+
+                        <div class="summary-total">
+
+                            <span>
+                                Total
+                            </span>
+
+                            <strong id="checkout-total">
+                                ₹0
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <form id="checkoutForm">
+
+                        <button
+                            type="submit"
+                            class="checkout-place-order-btn">
+
+                            🎉 Place Order
+
+                        </button>
+
+                    </form>
+
+
+                    <button
+                        class="continue-shopping"
+                        onclick="closeCheckout()">
+
+                        ← Continue Shopping
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     ORDER SUCCESS MODAL
+===================================================== -->
+
+<div
+    class="modal"
+    id="orderSuccessModal">
+
+    <div class="modal-content order-success-modal">
+
+        <div class="success-icon">
+            🎉
+        </div>
+
+
+        <h2>
+            Order Placed Successfully!
+        </h2>
+
+
+        <p>
+            Thank you for shopping with Pencilo.
+        </p>
+
+
+        <div class="order-success-info">
+
+            <span>
+                Order ID
+            </span>
+
+            <strong id="success-order-id">
+                PEN000000
+            </strong>
+
+        </div>
+
+
+        <div class="order-success-info">
+
+            <span>
+                Total Amount
+            </span>
+
+            <strong id="success-order-total">
+                ₹0
+            </strong>
+
+        </div>
+
+
+        <button
+            class="primary-btn"
+            onclick="closeOrderSuccess()">
+
+            Continue Shopping
+
+        </button>
+
+
+        <button
+            class="secondary-btn"
+            onclick="closeOrderSuccess(); openOrders();">
+
+            📦 View My Orders
+
+        </button>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     MY ORDERS MODAL
+===================================================== -->
+
+<div
+    class="orders-modal"
+    id="ordersModal">
+
+    <div
+        class="orders-overlay"
+        onclick="closeOrders()">
+    </div>
+
+
+    <div class="orders-container">
+
+
+        <div class="orders-header">
+
+            <div>
+
+                <h2>
+                    📦 My Orders
+                </h2>
+
+                <p>
+                    View your previous purchases
+                </p>
+
+            </div>
+
+
+            <button
+                class="orders-close"
+                onclick="closeOrders()">
+
+                ✕
+
+            </button>
+
+        </div>
+
+
+        <div
+            class="orders-list"
+            id="orders-list">
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
